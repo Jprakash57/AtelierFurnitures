@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #F7F5F0;
+  --color-surface: #EFECE6;
+  --color-ink: #1C1917;
+  --color-muted: #68615B;
+  --color-clay: #B85D3B;
+  --color-brass: #9A7B4F;
+  --color-hairline: #E2DDD5;
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+
+  --tracking-editorial: -0.03em;
+}
+
+@layer base {
+  html {
+    background-color: #F7F5F0;
+    color: #1C1917;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #F7F5F0;
+    color: #1C1917;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: #1C1917;
+    color: #F7F5F0;
+  }
+}
+
+/* Subtle warm limestone color grading across architectural photography */
+.photo-warm-grade {
+  filter: sepia(0.06) contrast(0.98) saturate(0.94);
+}
+
+/* Hide scrollbars cleanly for horizontal mobile snap-scroll carousels */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
